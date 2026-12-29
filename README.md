@@ -8,12 +8,13 @@ I work on conjectures recorded in the [OEIS](https://oeis.org) and in recent pap
 
 ### Selected results
 
-1. **[A333593](https://oeis.org/A333593):** full proof of Bala's supercongruence a(mp^r) ≡ a(mp^{r−1}) (mod p^{3r}), and of his two-parameter family. [Paper](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/a333593_supercongruence.pdf)
-2. **[A286885](https://oeis.org/A286885):** Sun's conjecture that every 6n+1 is x² + 3y² + 54z², proved under GRH and verified unconditionally to 2.1·10¹². [Paper](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/a286885_ternary_grh.pdf)
-3. **[A343093](https://oeis.org/A343093):** proof of Bala's conjectured generating function for rooted toroidal maps without isthmuses. [Repository](https://github.com/markprizmic1-source/isthmus-free-toroidal-maps)
-4. **[A006717](https://oeis.org/A006717) / [A003111](https://oeis.org/A003111):** new terms, the transversal counts of the cyclic Latin squares of orders 27 and 29. [Repository](https://github.com/markprizmic1-source/cyclic-latin-transversals)
-5. **Wiener index of graphs:** a counterexample (cubic, n = 36, SAT-verified) to the Knor–Škrekovski–Tepeh conjecture that Wiener-minimal regular graphs have minimum diameter, and their acyclicity conjecture for minimum Wiener orientations proved for subcubic graphs of girth ≥ 5. [Preprints](https://github.com/markprizmic1-source/preprints#mathematics-and-science-projects)
-6. **[A244973](https://oeis.org/A244973):** Sun's (pn)³ supercongruence for all n; the last step uses Coleman integration. [Write-up](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/notes/a244973_full_proof.md)
+1. **Poonen's conjecture, period 6:** no rational number has exact period 6 under x ↦ x² + c. Stoll's conditional theorem made unconditional using the Lean theorems of constantterm/gln and OpenAI (unrefereed), with L'''(J,1) = 0.836013594… certified by ball arithmetic. [Paper](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/poonen_period6.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2612.rational-6-cycles-quadratic-polynomials) · [Zenodo](https://doi.org/10.5281/zenodo.25755294)
+2. **[A333593](https://oeis.org/A333593):** full proof of Bala's supercongruence a(mp^r) ≡ a(mp^{r−1}) (mod p^{3r}), and of his two-parameter family. [Paper](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/a333593_supercongruence.pdf)
+3. **[A286885](https://oeis.org/A286885):** Sun's conjecture that every 6n+1 is x² + 3y² + 54z², proved using the Lean proofs of GRH by Alpöge and of RH for elliptic curves by OpenAI, and verified independently to 2.1·10¹². [Paper](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/a286885_ternary_grh.pdf)
+4. **[A343093](https://oeis.org/A343093):** proof of Bala's conjectured generating function for rooted toroidal maps without isthmuses. [Repository](https://github.com/markprizmic1-source/isthmus-free-toroidal-maps)
+5. **[A006717](https://oeis.org/A006717) / [A003111](https://oeis.org/A003111):** new terms, the transversal counts of the cyclic Latin squares of orders 27 and 29. [Repository](https://github.com/markprizmic1-source/cyclic-latin-transversals)
+6. **Wiener index of graphs:** a counterexample (cubic, n = 36, SAT-verified) to the Knor–Škrekovski–Tepeh conjecture that Wiener-minimal regular graphs have minimum diameter, and their acyclicity conjecture for minimum Wiener orientations proved for subcubic graphs of girth ≥ 5. [Preprints](https://github.com/markprizmic1-source/preprints#mathematics-and-science-projects)
+7. **[A244973](https://oeis.org/A244973):** Sun's (pn)³ supercongruence for all n; the last step uses Coleman integration. [Write-up](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/notes/a244973_full_proof.md)
 
 ### Repositories
 
